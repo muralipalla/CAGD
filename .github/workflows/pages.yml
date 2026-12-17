@@ -30,6 +30,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html 404.html sitemap.xml .nojekyll LICENSE _site/
+          cp googlecc74660553b79a79.html _site/
           cp -r assets cad-modules programming-modules self-assessment-quizzes _site/
           # Keep this draft page offline while retaining the two shared engines
           # used by the Euler-angle visualization in geometric-transformations.

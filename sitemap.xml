@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://muralipalla.github.io/CAGD/</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/axis-conjugation/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/b-splines/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/bezier-curves/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/cad-software-data-exchange/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/cad-workflow/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/curves/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/euler-characteristic/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/geometric-transformations/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/hermite-curves/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/mobius-surface/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/rational-bezier-curves/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/references/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/sketch-constraints/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/solid-modeling/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/surfaces/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/cad-modules/sweep-surface/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/b-spline-basis-functions/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/b-spline-surfaces/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/b-splines-nurbs/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/bezier-curves/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/coons-patch/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/hermite-curves/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/interpolation/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/programming-modules/parametric-patterns/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/self-assessment-quizzes/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/self-assessment-quizzes/gd-and-t-concepts/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/self-assessment-quizzes/gd-and-t-question-bank/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/self-assessment-quizzes/geometry-and-curves/index.html</loc></url>
+  <url><loc>https://muralipalla.github.io/CAGD/self-assessment-quizzes/solid-modeling/index.html</loc></url>
+</urlset>

@@ -37,6 +37,19 @@ jobs:
           rm -- _site/cad-modules/intrinsic-extrinsic-rotations/index.html
           rm -- _site/cad-modules/intrinsic-extrinsic-rotations/app.css
           rm -- _site/cad-modules/intrinsic-extrinsic-rotations/app.js
+      - name: Generate text sitemap from the published XML
+        shell: python
+        run: |
+          from pathlib import Path
+          from xml.etree import ElementTree
+
+          site = Path("_site")
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          pages = ElementTree.parse(site / "sitemap.xml").findall("sm:url", ns)
+          urls = [page.findtext("sm:loc", default="", namespaces=ns).strip() for page in pages]
+          if not urls or not all(urls):
+              raise ValueError("Every sitemap entry must have a URL")
+          (site / "sitemap.txt").write_text("\n".join(urls) + "\n", encoding="utf-8")
       - name: Verify Euler viewer dependencies
         shell: bash
         run: |
